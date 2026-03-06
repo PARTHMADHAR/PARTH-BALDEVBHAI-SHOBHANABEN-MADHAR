@@ -1,0 +1,30 @@
+{
+  "name": "PARTH BALDEVBHAI SHOBHANABEN MADHAR",
+  "emails": [ "madhar.parth123@gmail.com", "madhar.parth@zohomail.in" ],
+  "phone": "+91 9328243544",
+  "about": "Electrical Engineer @VGEC, Chandkheda under GTU | Focused on Embedded Systems & VLSI | Bridging Hardware Design with Cybersecurity & Ethical Hacking.",
+  "skills": [
+    "C language",
+    "python",
+    "kicad",
+    "leadership",
+    "System Architecture",
+    "Performance Optimization"
+  ],
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/parth-madhar-82a557392"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "platform": "Twitter",
+      "url": "https://x.com/000Parth0000"
+    }
+  ],
+  "photo": "-",
+  "video": "-"
+}
